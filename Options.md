@@ -19,6 +19,8 @@
    [area-min-relative-size="{ number|{w:number,h:number} }"]
    [cropject="{cropWidth:number,cropHeight:number,cropTop:number,cropLeft:number}"]
    [area-init-size="{ number|{w:number,h:number} }"]
+   [area-init-coords="{ number|{w:number,h:number} }"]
+   [area-init-is-relative-to-image="{boolean}" ]
    [result-image-size="{ number|{w:number,h:number}|[{w:number,h:number},{w:number,h:number},...] }"]
    [result-image-format="{string}"]
    [result-image-quality="{number}"]
@@ -88,6 +90,20 @@ Assignable angular expression to data-bind to. NgImgCrop puts an url blob of a c
 ### area-init-size
 
 *Optional*. Min. width/height of the crop area (in pixels) to start with, overriding the standard 200*200 crop area ratio. Default: false
+
+### area-init-coords
+
+*Optional*. The x and y of the crop area (in pixels) to start with, relative to canvas.
+
+### area-init-is-relative-to-image
+
+*Optional*. If set to true, the area-init-coords and area-init-size is scaled according to canvas size.
+ > Example: area-init-coords are {x: 100, y: 100}, area-init-size {w: 100, h: 100}    
+ > Image is 1000x1000  
+ >   
+ > If canvas is 500x500 Crop coordinates will be x: 50, y: 50, w: 50, h: 50  
+ > If canvas is 100x100 crop coordinates will be x: 10, y: 10, w: 10, h: 10 
+
 
 ### result-image-size
 
