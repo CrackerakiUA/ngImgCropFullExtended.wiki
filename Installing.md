@@ -2,13 +2,20 @@
 
 ## Installing
 
-### Download
-
-You have four options to get the files:
+#### Download directly
 - [Download ngImgCropExtended](https://github.com/CrackerakiUA/ngImgCropExtended/archive/master.zip) files from GitHub.
-- Use Bower to download the files. Just run `bower install ngImgCropFullExtended`.
-- Use Npm to download the files. Just run `npm i ng-img-crop-full-extended`.
-- Use Meteor to download the files. Just run `meteor add correpw:ng-img-crop-full-extended`.
+
+#### Bower
+	bower install ngImgCropFullExtended
+
+#### NPM
+	npm install ng-img-crop-full-extended
+
+#### Meteor
+	meteor add correpw:ng-img-crop-full-extended
+
+#### JSPM
+	import "ng-img-crop-full-extended/compile/unminified/ng-img-crop.js";
 
 ### Add files
 
@@ -20,7 +27,7 @@ Add the scripts to your application. Make sure the `ng-img-crop.js` file is inse
 <link rel="stylesheet" type="text/css" href="ng-img-crop.css">
 ```
 
-### Add a dependancy
+### Add a dependency
 
 Add the image crop module as a dependancy to your application module:
 
