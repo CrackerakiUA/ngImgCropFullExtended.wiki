@@ -21,6 +21,7 @@
    [area-init-size="{ number|{w:number,h:number} }"]
    [area-init-coords="{ number|{w:number,h:number} }"]
    [area-init-is-relative-to-image="{boolean}" ]
+   [canvas-scalemode="{string}" ]
    [result-image-size="{ number|{w:number,h:number}|[{w:number,h:number},{w:number,h:number},...] }"]
    [result-image-format="{string}"]
    [result-image-quality="{number}"]
@@ -104,6 +105,9 @@ Assignable angular expression to data-bind to. NgImgCrop puts an url blob of a c
  > If canvas is 500x500 Crop coordinates will be x: 50, y: 50, w: 50, h: 50  
  > If canvas is 100x100 crop coordinates will be x: 10, y: 10, w: 10, h: 10 
 
+### canvas-scalemode
+
+*Optional* Default value is 'fixed-height'. If set to 'full-width' the directive uses all width available and the canvas expands in height as much as it need to maintain the aspect ratio. If set to 'fixed-height', the directive is restricted by a parent element in height
 
 ### result-image-size
 
